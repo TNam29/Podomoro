@@ -1,0 +1,7 @@
+// Simple placeholder - Replace with actual PNG files before production build
+// For development, you can:
+// 1. Use any 1024x1024 PNG image
+// 2. Generate icons at: https://easyappicon.com/
+// 3. Or use Expo's asset generator
+
+// This file is just a placeholder reminder
