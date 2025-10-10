@@ -1,10 +1,10 @@
 #  Task Timer - Pomodoro App
 
-Ứng dụng Pomodoro Timer hiện đại được xây dựng bằng React Native và Expo, giúp bạn quản lý thời gian làm việc hiệu quả với kỹ thuật Pomodoro.
+Ứng dụng Pomodoro Timer được xây dựng bằng React Native và Expo, giúp quản lý thời gian làm việc hiệu quả.
 
 ##  Tính năng chính
 
-###  Yêu cầu tối thiểu (Đã hoàn thành)
+###  Yêu cầu:
 
 -  **Hai chế độ timer**: Work (25 phút) và Break (5 phút)
 -  **Timer chạy nền**: Ứng dụng tiếp tục đếm ngược khi chuyển sang background
@@ -18,7 +18,7 @@
 -  **Biểu đồ thống kê**: Xem số phiên hoàn thành theo ngày/tuần với biểu đồ trực quan
 -  **Lịch sử chi tiết**: Xem lại tất cả các phiên đã hoàn thành
 -  **Thống kê hàng ngày**: Theo dõi năng suất với số liệu cụ thể
--  **Insights thông minh**: Nhận gợi ý dựa trên hiệu suất của bạn
+-  **Insights thông minh**: Nhận gợi ý dựa trên hiệu suất 
 -  **Cài đặt thông báo**: Bật/tắt thông báo, âm thanh, rung
 -  **Keep Awake**: Màn hình không tắt khi timer đang chạy
 -  **Haptic Feedback**: Phản hồi chạm cho trải nghiệm tốt hơn
@@ -29,7 +29,7 @@
 
 ### 1. Màn hình Timer
 
-![](screenshots/timer.png)
+![](screenshots/timer2.png)
 
 - **START**: Bắt đầu phiên làm việc
 - **PAUSE**: Tạm dừng timer
@@ -38,7 +38,7 @@
 - **SKIP**: Bỏ qua phiên hiện tại
 - **Chuyển đổi mode**: Chọn giữa Work và Break (chỉ khi idle)
 
-  ![](screenshots/timer2.png)
+  ![](screenshots/timer.png)
 
 ### 2. Màn hình Statistics
 
