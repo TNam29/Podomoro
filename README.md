@@ -29,6 +29,8 @@
 
 ### 1. Màn hình Timer
 
+![](screenshots/timer.png)
+
 - **START**: Bắt đầu phiên làm việc
 - **PAUSE**: Tạm dừng timer
 - **RESUME**: Tiếp tục timer
@@ -36,7 +38,11 @@
 - **SKIP**: Bỏ qua phiên hiện tại
 - **Chuyển đổi mode**: Chọn giữa Work và Break (chỉ khi idle)
 
+  ![](screenshots/timer2.png)
+
 ### 2. Màn hình Statistics
+
+![](screenshots/thongke.png)
 
 - Xem tổng quan ngày hôm nay
 - Biểu đồ hoạt động trong tuần
@@ -44,11 +50,15 @@
 
 ### 3. Màn hình History
 
+![](screenshots/lichsu.png)
+
 - Xem lịch sử 50 phiên gần nhất
 - Thống kê tổng hợp theo ngày
 - Pull-to-refresh để cập nhật
 
 ### 4. Màn hình Settings
+
+![](screenshots/caidat.png)
 
 - Điều chỉnh thời gian Work (1-60 phút)
 - Điều chỉnh thời gian Break (1-30 phút)
